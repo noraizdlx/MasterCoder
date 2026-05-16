@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(124, 58, 237, 0.22), transparent 32rem),
+    radial-gradient(circle at 80% 10%, rgba(118, 247, 255, 0.14), transparent 28rem),
+    #050816;
+  color: #eef7ff;
+}
+
+::selection {
+  background: rgba(118, 247, 255, 0.28);
+}
+
+.prose-story p {
+  margin-bottom: 1.35rem;
+  color: rgba(238, 247, 255, 0.86);
+  line-height: 1.9;
+  font-size: 1.075rem;
+}
+
+.prose-story p:first-letter {
+  color: #76f7ff;
+}
